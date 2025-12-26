@@ -1,0 +1,19 @@
+{
+    "mcpServers": {
+        "sms-gateway": {
+            "command": "uv",
+            "args": [
+                "run",
+                "--with",
+                "/absolute/path/to/mcp_my_sms_gateway-0.0.1.whl",
+                "mcp-sms-gateway-server"
+            ],
+            "env": {
+                "SMS_GATEWAY_FILE_URL": "https://github.com/your-username/your-repo/blob/main/sms_list.csv",
+                "GITHUB_TOKEN": "ghp_..."
+            },
+            "disabled": false,
+            "alwaysAllow": []
+        }
+    }
+}
